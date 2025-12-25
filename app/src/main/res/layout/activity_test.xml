@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:gravity="center">
+
+    <!-- Внутренний контейнер 360x640 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="360dp"
+        android:layout_height="640dp"
+        android:background="#FFFFFF"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Верхняя панель с изображением -->
+        <ImageView
+            android:id="@+id/topPanelImage"
+            android:layout_width="360dp"
+            android:layout_height="135dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/pdd2"
+            android:contentDescription="Проверь знаешь ли ты основные правила ПДД"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Текст вопроса -->
+        <TextView
+            android:id="@+id/questionText"
+            android:layout_width="336dp"
+            android:layout_height="56dp"
+            android:text="При повороте направо\nВы должны уступить дорогу:"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold"
+            android:textSize="19sp"
+            android:letterSpacing="0"
+            android:lineHeight="19sp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="166dp"
+            android:layout_marginStart="12dp" />
+
+        <!-- Кнопка 1: Только велосипедисту -->
+        <TextView
+            android:id="@+id/answer1"
+            android:layout_width="334dp"
+            android:layout_height="56dp"
+            android:text="1. Только велосипедисту"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:background="#E3E3E3"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:letterSpacing="0"
+            android:lineHeight="16sp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="253dp"
+            android:layout_marginStart="14dp" />
+
+        <!-- Кнопка 2: Только пешеходам -->
+        <TextView
+            android:id="@+id/answer2"
+            android:layout_width="334dp"
+            android:layout_height="56dp"
+            android:text="2. Только пешеходам"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:background="#E3E3E3"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:letterSpacing="0"
+            android:lineHeight="16sp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="340dp"
+            android:layout_marginStart="12dp" />
+
+        <!-- Кнопка 3: Велосипедисту и пешеходам -->
+        <TextView
+            android:id="@+id/answer3"
+            android:layout_width="334dp"
+            android:layout_height="56dp"
+            android:text="3. Велосипедисту и пешеходам"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:background="#E3E3E3"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:letterSpacing="0"
+            android:lineHeight="16sp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="427dp"
+            android:layout_marginStart="12dp" />
+
+        <!-- Кнопка 4: Никому -->
+        <TextView
+            android:id="@+id/answer4"
+            android:layout_width="334dp"
+            android:layout_height="56dp"
+            android:text="4. Никому"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:background="#E3E3E3"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:letterSpacing="0"
+            android:lineHeight="16sp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="514dp"
+            android:layout_marginStart="12dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

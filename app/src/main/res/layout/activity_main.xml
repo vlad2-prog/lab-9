@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#70C041"
+    android:gravity="center">
+
+    <!-- Внутренний контейнер с фиксированными размерами -->
+    <RelativeLayout
+        android:layout_width="360dp"
+        android:layout_height="640dp"
+        android:background="#70C041">
+
+        <!-- Текст вопроса -->
+
+        <!-- Кнопка НАЧАТЬ -->
+        <TextView
+            android:id="@+id/questionTextView"
+            android:layout_width="325dp"
+            android:layout_height="337dp"
+            android:layout_marginLeft="18dp"
+            android:layout_marginTop="108dp"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:letterSpacing="0.02"
+            android:lineHeight="38sp"
+            android:padding="25dp"
+            android:text="Проверь, знаешь ли ты основные правила ПДД?"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/startButton"
+            android:layout_width="186dp"
+            android:layout_height="59dp"
+            android:layout_marginLeft="87dp"
+            android:layout_marginTop="480dp"
+            android:background="#FFFEFE"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:letterSpacing="0"
+            android:lineHeight="24sp"
+            android:text="НАЧАТЬ"
+            android:textColor="#70C041"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+    </RelativeLayout>
+
+</FrameLayout>

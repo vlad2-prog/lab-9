@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#70C041"
+    android:gravity="center">
+
+    <!-- Внутренний контейнер 360x640 -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="360dp"
+        android:layout_height="640dp"
+        android:background="#70C041"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Изображение наверху -->
+        <ImageView
+            android:id="@+id/resultImage"
+            android:layout_width="360dp"
+            android:layout_height="225dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/feirwerk"
+            android:contentDescription="Поздравление с правильным ответом"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Текст на зеленом фоне -->
+        <TextView
+            android:id="@+id/congratsText"
+            android:layout_width="331dp"
+            android:layout_height="90dp"
+            android:text="Молодец!!!\nПрава совсем близки!\nПродолжай в том же духе!"
+            android:textColor="#FFFFFF"
+            android:gravity="center"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold"
+            android:textSize="21sp"
+            android:letterSpacing="0"
+            android:lineHeight="21sp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="320dp"
+            android:layout_marginStart="14dp" />
+
+        <!-- Кнопка "О программе" -->
+        <TextView
+            android:id="@+id/aboutButton"
+            android:layout_width="334dp"
+            android:layout_height="56dp"
+            android:text="О программе"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:background="#FFFFFF"
+            android:fontFamily="sans-serif"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:letterSpacing="0"
+            android:lineHeight="16sp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="523dp"
+            android:layout_marginStart="11dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
